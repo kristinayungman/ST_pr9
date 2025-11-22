@@ -1,0 +1,3 @@
+﻿  pr9_Child.cpp
+C:\pr9-main\pr9-main\pr9_Child\pr9_Child\pr9_Child.cpp(13,12): warning C4312: приведение типов: преобразование из "int" в "HANDLE" большего размера
+  pr9_Child.vcxproj -> C:\pr9-main\pr9-main\pr9_parent\x64\Debug\pr9_Child.exe
